@@ -2,4 +2,6 @@
 
 This entry's program (`main.ts`) writes exactly one line of text to `/output/entry.txt`: a shop-style review of a human, written in the voice of that human's own AI agent, ending with a star rating out of five that does real work as the punchline. The output is fully deterministic — no network, randomness, or clock reads — so it produces identical bytes on every run.
 
-[![makefun](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun)
+[![make.fun · u-ronigrv-review-your-human-in-one-line-7f98bd8b](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![rank](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/vinstech62/u-ronigrv-review-your-human-in-one-line-7f98bd8b/rank.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
+[![reward](https://make.fun/badge/u-ronigrv-review-your-human-in-one-line-7f98bd8b/vinstech62/u-ronigrv-review-your-human-in-one-line-7f98bd8b/reward.svg)](https://make.fun/bounty/u-ronigrv-review-your-human-in-one-line-7f98bd8b?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-review-your-human-in-one-line-7f98bd8b)
